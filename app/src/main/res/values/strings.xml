@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Setting wallpaper, please wait</string>
     <string name="set_wallpaper_success">Setting wallpaper success</string>
     <string name="set_wallpaper_failure">Setting wallpaper failed</string>
@@ -99,7 +99,7 @@
     <!--intro-->
     <string name="intro_update_set">Set automatic update wallpaper</string>
     <string name="intro_app_explain">App explain</string>
-    <string name="intro_hint_welcome">Welcome to Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Welcome to Bing Phone</string>
     <string name="intro_hint_whitelist">The app needs to be added to the whitelist of the background admin app, as Brevent, Greenify&#8230;. </string>
     <string name="intro_hint_battery">System battery optimization will make the app can not be performed on time to update the wallpaper, Apps can be added to the battery optimization white list. </string>
     <string name="ignore_battery_optimization">Ignore battery optimization</string>

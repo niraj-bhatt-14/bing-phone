@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--2020-07-28-->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Veuillez-patienter, mise à jour du fond d\'écran&#8230;</string>
     <string name="set_wallpaper_success">Fond d\'écran mis à jour</string>
     <string name="set_wallpaper_failure">Échec de l\'application du fond d\'écran</string>
@@ -95,7 +95,7 @@
     <!--intro-->
     <string name="intro_update_set">Mise à jour du fond d\'écran</string>
     <string name="intro_app_explain">Explications</string>
-    <string name="intro_hint_welcome">Bienvenue dans Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Bienvenue dans Bing Phone</string>
     <string name="intro_hint_whitelist">L\'application doit être ajoutée à la liste blanche des applications de gestion d\'arrière-plan telles que Brevent, Greenify&#8230;</string>
     <string name="intro_hint_battery">L\'optimisation de la batterie par Android peut empêcher l\'application de mettre régulièrement à jour le fond d\'écran.</string>
     <string name="ignore_battery_optimization">Désactiver l\'optimisation de la batterie</string>

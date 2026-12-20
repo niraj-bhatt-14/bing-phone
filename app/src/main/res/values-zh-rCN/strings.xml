@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Starth必应壁纸</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">正在设置壁纸，请稍候</string>
     <string name="set_wallpaper_success">壁纸设置成功</string>
     <string name="set_wallpaper_failure">壁纸设置失败</string>
@@ -97,7 +97,7 @@
     <!--intro-->
     <string name="intro_update_set">设置自动更新壁纸</string>
     <string name="intro_app_explain">应用说明</string>
-    <string name="intro_hint_welcome">欢迎使用Starth必应壁纸</string>
+    <string name="intro_hint_welcome">欢迎使用Bing Phone</string>
     <string name="intro_hint_whitelist">需要将该应用添加到后台管理应用的白名单中，如黑阀, 绿色守护等。</string>
     <string name="intro_hint_battery">系统电池优化会使应用不能准时执行更新壁纸操作，可以将应用添加到电池优化白名单中。</string>
     <string name="ignore_battery_optimization">忽略电池优化</string>

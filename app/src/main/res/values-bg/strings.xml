@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Задаване на тапета, моля изчакайте…</string>
     <string name="set_wallpaper_success">Тапетът е зададен</string>
     <string name="set_wallpaper_failure">Тапетът не е зададен</string>
@@ -100,7 +100,7 @@
     <string name="menu_set_wallpaper_mode_both">Тапет и начален и екран</string>
     <!--intro-->
     <string name="intro_update_set">Автоматична промяна на тапет</string>
-    <string name="intro_hint_welcome">Добре дошли в Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Добре дошли в Bing Phone</string>
     <string name="intro_hint_whitelist">Добавете приложението в whitelist backgound admin apps, as Brevent, Greenify&#8230;. </string>
     <string name="intro_hint_battery">Оптимизацията на батерията може да доведе до не навременна промяна на тапета. Приложението трябва да се добави към battery optimization white list. </string>
     <string name="ignore_battery_optimization">Деактивиране оптимизирането на батерията</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Achtergrond aanpassen, even geduld</string>
     <string name="set_wallpaper_success">Afbeelding succesvol aangepast</string>
     <string name="set_wallpaper_failure">Afbeelding aanpassen mislukt</string>
@@ -100,7 +100,7 @@
     <string name="menu_set_wallpaper_mode_both">Plaats op het start- en vergrendelscherm</string>
     <!--intro-->
     <string name="intro_update_set">Stel de wijze van automatisch updaten in</string>
-    <string name="intro_hint_welcome">Welkom bij Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Welkom bij Bing Phone</string>
     <string name="intro_hint_whitelist">Deze app moet toegevoegd worden aan de lijst van toegestane achtergrondapplicaties&#8230;. </string>
     <string name="intro_hint_battery">Batterij-optimalisatie zorgt er voor dat deze app misschien niet altijd goed zal functioneren. Zet batterij-optimalisatie uit als de app niet (altijd) goed werkt. </string>
     <string name="ignore_battery_optimization">Negeer batterij-optimalisatie</string>

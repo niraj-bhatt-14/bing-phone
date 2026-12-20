@@ -32,7 +32,7 @@
                 android:key="pref_set_wallpaper_day_fully_automatic_update_interval"
                 android:title="@string/pref_set_wallpaper_daily_update_interval" />
 
-        <me.liaoheng.wallpaper.widget.TimePreference
+        <com.niraj_bhatt.bing_phone.widget.TimePreference
                 android:contentDescription="@string/pref_set_wallpaper_daily_update_time"
                 android:key="pref_set_wallpaper_day_auto_update_time"
                 app:useSimpleSummaryProvider="true"
@@ -88,7 +88,7 @@
                 android:summary="@string/pref_auto_save_wallpaper_summary"
                 android:title="@string/pref_auto_save_wallpaper_title" />
 
-        <me.liaoheng.wallpaper.widget.SeekBarDialogPreference
+        <com.niraj_bhatt.bing_phone.widget.SeekBarDialogPreference
                 android:contentDescription="@string/pref_stack_blur"
                 android:defaultValue="0"
                 app:useSimpleSummaryProvider="true"
@@ -104,7 +104,7 @@
                 android:key="pref_stack_blur_mode"
                 android:title="@string/pref_stack_blur_mode" />
 
-        <me.liaoheng.wallpaper.widget.SeekBarDialogPreference
+        <com.niraj_bhatt.bing_phone.widget.SeekBarDialogPreference
             android:contentDescription="@string/pref_brightness"
             android:defaultValue="0"
             app:useSimpleSummaryProvider="true"

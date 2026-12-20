@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Cambiando fondo, espere</string>
     <string name="set_wallpaper_success">Cambio de fondo correcto</string>
     <string name="set_wallpaper_failure">Falló el cambio de fondo</string>
@@ -94,7 +94,7 @@
     <!--intro-->
     <string name="intro_update_set">Establecer actualización de fondo de pantalla automático</string>
     <string name="intro_app_explain">Explicación de la aplicación</string>
-    <string name="intro_hint_welcome">Bienvenido a Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Bienvenido a Bing Phone</string>
     <string name="intro_hint_whitelist">La aplicación necesita ser añadida a la lista blanca de la aplicación de administración en segundo plano, como Brevent, Greenify&#8230;. </string>
     <string name="intro_hint_battery">La optimización de la batería del sistema hará que la aplicación no se pueda ejecutar a tiempo para actualizar el fondo de pantalla, Las aplicaciones se pueden añadir a la lista blanca de optimización de la batería. </string>
     <string name="ignore_battery_optimization">Ignorar la optimización de la batería</string>

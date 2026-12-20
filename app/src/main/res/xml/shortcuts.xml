@@ -7,8 +7,8 @@
             android:shortcutShortLabel="@string/pref_set_wallpaper_auto_mode_both">
         <intent
                 android:action="android.intent.action.VIEW"
-                android:targetClass="me.liaoheng.wallpaper.ui.ShortcutActivity"
-                android:targetPackage="me.liaoheng.wallpaper">
+                android:targetClass="com.niraj_bhatt.bing_phone.ui.ShortcutActivity"
+                android:targetPackage="com.niraj_bhatt.bing_phone">
             <extra
                     android:name="set_wallpaper_mode"
                     android:value="0" />
@@ -26,8 +26,8 @@
             android:shortcutShortLabel="@string/pref_set_wallpaper_auto_mode_home">
         <intent
                 android:action="android.intent.action.VIEW"
-                android:targetClass="me.liaoheng.wallpaper.ui.ShortcutActivity"
-                android:targetPackage="me.liaoheng.wallpaper">
+                android:targetClass="com.niraj_bhatt.bing_phone.ui.ShortcutActivity"
+                android:targetPackage="com.niraj_bhatt.bing_phone">
             <extra
                     android:name="set_wallpaper_mode"
                     android:value="1" />
@@ -45,8 +45,8 @@
             android:shortcutShortLabel="@string/pref_set_wallpaper_auto_mode_lock">
         <intent
                 android:action="android.intent.action.VIEW"
-                android:targetClass="me.liaoheng.wallpaper.ui.ShortcutActivity"
-                android:targetPackage="me.liaoheng.wallpaper">
+                android:targetClass="com.niraj_bhatt.bing_phone.ui.ShortcutActivity"
+                android:targetPackage="com.niraj_bhatt.bing_phone">
             <extra
                     android:name="set_wallpaper_mode"
                     android:value="2" />

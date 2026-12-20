@@ -17,7 +17,7 @@
 #}
 -keepattributes Signature
 -keepattributes *Annotation*
--keep class me.liaoheng.wallpaper.model.** { <fields>; }
+-keep class com.niraj_bhatt.bing_phone.model.** { <fields>; }
 
 -dontwarn com.google.android.gms.ads.identifier.AdvertisingIdClient$Info
 -dontwarn com.google.android.gms.ads.identifier.AdvertisingIdClient

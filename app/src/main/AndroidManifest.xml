@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="me.liaoheng.wallpaper">
+    package="com.niraj_bhatt.bing_phone">
 
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.INTERNET" />
@@ -19,8 +19,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
-    <permission android:name="me.liaoheng.wallpaper.permission.UPDATE_LIVE_WALLPAPER" />
-    <uses-permission android:name="me.liaoheng.wallpaper.permission.UPDATE_LIVE_WALLPAPER" />
+    <permission android:name="com.niraj_bhatt.bing_phone.permission.UPDATE_LIVE_WALLPAPER" />
+    <uses-permission android:name="com.niraj_bhatt.bing_phone.permission.UPDATE_LIVE_WALLPAPER" />
 
     <queries>
         <intent>
@@ -98,7 +98,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="me.liaoheng.wallpaper.UPDATE_WALLPAPER_COVER_STORY" />
+                <action android:name="com.niraj_bhatt.bing_phone.UPDATE_WALLPAPER_COVER_STORY" />
                 <action android:name="TITLE_CLICK" />
                 <action android:name="CONTENT_CLICK" />
                 <action android:name="CLICK_RETRY" />
@@ -114,7 +114,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="me.liaoheng.wallpaper.UPDATE_WALLPAPER_COVER_STORY" />
+                <action android:name="com.niraj_bhatt.bing_phone.UPDATE_WALLPAPER_COVER_STORY" />
                 <action android:name="TITLE_CLICK" />
                 <action android:name="CLICK_RETRY" />
             </intent-filter>
@@ -142,7 +142,7 @@
             android:name=".service.AutoSetWallpaperBroadcastReceiver"
             android:exported="true">
             <intent-filter>
-                <action android:name="me.liaoheng.wallpaper.ALARM_TASK_SCHEDULE" />
+                <action android:name="com.niraj_bhatt.bing_phone.ALARM_TASK_SCHEDULE" />
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
         </receiver>
@@ -162,8 +162,8 @@
             tools:targetApi="q">
             <intent-filter>
                 <action android:name="android.service.wallpaper.WallpaperService" />
-                <action android:name="me.liaoheng.wallpaper.UPDATE_LIVE_WALLPAPER" />
-                <action android:name="me.liaoheng.wallpaper.ACTION_DEBUG_LOG" />
+                <action android:name="com.niraj_bhatt.bing_phone.UPDATE_LIVE_WALLPAPER" />
+                <action android:name="com.niraj_bhatt.bing_phone.ACTION_DEBUG_LOG" />
             </intent-filter>
 
             <meta-data
@@ -173,7 +173,7 @@
 
         <provider
             android:name=".data.provider.TasksProvider"
-            android:authorities="me.liaoheng.wallpaper"
+            android:authorities="com.niraj_bhatt.bing_phone"
             android:exported="false" />
 
         <provider

@@ -10,13 +10,13 @@ if (isFirebase) {
 }
 
 android {
-    namespace 'me.liaoheng.wallpaper'
-    compileSdk 35
+    namespace 'com.niraj_bhatt.bing_phone'
+    compileSdk 36
 
     defaultConfig {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion 35
-        applicationId "me.liaoheng.wallpaper"
+        applicationId "com.niraj_bhatt.bing_phone"
         versionCode 11005
         versionName "1.10.05"
     }
@@ -127,11 +127,8 @@ dependencies {
     implementation deps.rxlifecycle_android4
     implementation deps.joda_time_android
 
-    //https://github.com/Commit451/NativeStackBlur
-    implementation 'com.github.Commit451:NativeStackBlur:1.0.7'
-
     //https://github.com/scottyab/rootbeer
-    implementation 'com.github.scottyab:rootbeer:0.1.0'
+    implementation 'com.scottyab:rootbeer-lib:0.1.2'
 
     //https://github.com/Clans/FloatingActionButton
     implementation 'com.github.clans:fab:1.6.4'
@@ -144,8 +141,8 @@ dependencies {
 
     //    implementation group: "com.github.liaoheng", name: "common-core", version: "0.1.1-SNAPSHOT", changing: true
     //    implementation group: "com.github.liaoheng", name: "common-adapter", version: "0.1.1-SNAPSHOT", changing: true
-    implementation 'com.github.liaoheng:common-core:0.1.2-SNAPSHOT'
-    implementation 'com.github.liaoheng:common-adapter:0.1.2-SNAPSHOT'
+    implementation 'com.github.liaoheng:common-core:0.2.1'
+    implementation 'com.github.liaoheng:common-adapter:0.2.1'
 }
 //configurations.all {
 //    // check for updates every build

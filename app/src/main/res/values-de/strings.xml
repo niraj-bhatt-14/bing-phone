@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--2020-07-16-->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Hintergrundbild wird festgelegt, bitte warten</string>
     <string name="set_wallpaper_success">Hintergrundbild erfolgreich festgelegt</string>
     <string name="set_wallpaper_failure">Hintergrundbild festlegen fehlgeschlagen</string>
@@ -95,7 +95,7 @@
     <!--intro-->
     <string name="intro_update_set">Hintergrundbild automatisch ändern</string>
     <string name="intro_app_explain">App erklären</string>
-    <string name="intro_hint_welcome">Willkommen bei Starth Bing Hintergrundbild</string>
+    <string name="intro_hint_welcome">Willkommen bei Bing Phone</string>
     <string name="intro_hint_whitelist">Diese Anwendung muss zu den Ausnahmen der Hintergrundanwendungen hinzugefügt werden. </string>
     <string name="intro_hint_battery">Android Akku-Optimierung kann die korrekte Funktion der Anwendung behindern. Bitte diese Anwendung zu den Ausnahmen hinzufügen. </string>
     <string name="ignore_battery_optimization">Akku-Optimierung ignorieren</string>

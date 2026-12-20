@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--2020-07-16-->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Nastavujem pozadie prosím počkajte</string>
     <string name="set_wallpaper_success">Nastavenie pozadia úspešné</string>
     <string name="set_wallpaper_failure">Nastavenie pozadia zlyhalo</string>
@@ -95,7 +95,7 @@
     <!--intro-->
     <string name="intro_update_set">Nastaviť automatickú aktualizáciu pozadia</string>
     <string name="intro_app_explain">Popis aplikácie</string>
-    <string name="intro_hint_welcome">Vitajte v aplikácii Starth Bing Wallpaper</string>
+    <string name="intro_hint_welcome">Vitajte v aplikácii Bing Phone</string>
     <string name="intro_hint_whitelist">Aplikáciu je nutné pridať k výnimkám optimalizácie batérie, ako napr. Brevent, Greenify&#8230;. </string>
     <string name="intro_hint_battery">Funkcia Optimalizácie batérie spôsobí, že aplikácia nebude schopná vykonávať aktualizáciu pozadia. Aplikácie je možné pridať do výnimiek. </string>
     <string name="ignore_battery_optimization">Ignorovať Optimalizáciu batérie</string>

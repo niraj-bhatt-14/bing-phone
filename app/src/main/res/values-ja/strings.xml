@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">壁紙を設定中です。しばらくお待ちください。</string>
     <string name="set_wallpaper_success">壁紙を設定しました</string>
     <string name="set_wallpaper_failure">壁紙の設定に失敗しました</string>
@@ -94,7 +94,7 @@
     <!--intro-->
     <string name="intro_update_set">壁紙を自動更新に設定</string>
     <string name="intro_app_explain">アプリの説明</string>
-    <string name="intro_hint_welcome">Starth Bing Wallpaperへようこそ</string>
+    <string name="intro_hint_welcome">Bing Phoneへようこそ</string>
     <string name="intro_hint_whitelist">このアプリはBrevent、Greenify&#8230; などのバックグラウンド管理アプリのホワイトリストに追加する必要があります。 </string>
     <string name="intro_hint_battery">システムの電池の最適化は、アプリが壁紙を時間通りに更新できないようにしてしまいますが、 アプリを電池の最適化のホワイトリストに追加できます。 </string>
     <string name="ignore_battery_optimization">電池の最適化を無視</string>

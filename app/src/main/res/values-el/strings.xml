@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Ορισμός ταπετσαρίας, παρακαλώ περιμένετε</string>
     <string name="set_wallpaper_success">Επιτυχία ορισμού ταπετσαρίας</string>
     <string name="set_wallpaper_failure">Αποτυχία ορισμού ταπετσαρίας</string>
@@ -94,7 +94,7 @@
     <!--intro-->
     <string name="intro_update_set">Ορισμός αυτόματης ενημέρωσης ταπετσαρίας</string>
     <string name="intro_app_explain">Εξήγηση εφαρμογής</string>
-    <string name="intro_hint_welcome">Καλώς ήλθατε στην ταπετσαρία Starth Bing</string>
+    <string name="intro_hint_welcome">Καλώς ήλθατε στην εφαρμογή Bing Phone</string>
     <string name="intro_hint_whitelist">Η εφαρμογή πρέπει να προστεθεί στη λευκή λίστα των εφαρμογών παρασκηνίου, όπως το Brevent, Greenify&#8230;. </string>
     <string name="intro_hint_battery">Το σύστημα βελτιστοποίησης μπαταρίας θα κάνει την εφαρμογή να μην μπορεί να εκτελεστεί εγκαίρως για την ενημέρωση της ταπετσαρίας, Οι εφαρμογές μπορούν να προστεθούν στη λευκή λίστα βελτιστοποίησης μπαταρίας. </string>
     <string name="ignore_battery_optimization">Αγνόηση βελτιστοποιήσεων μπαταρίας</string>

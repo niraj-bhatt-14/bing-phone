@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Starth Bing Wallpaper</string>
+    <string name="app_name">Bing Phone</string>
     <string name="set_wallpaper_running">Установка обоев, пожалуйста, подождите</string>
     <string name="set_wallpaper_success">Обои успешно установлены</string>
     <string name="set_wallpaper_failure">Установка обоев не удалась</string>
@@ -94,7 +94,7 @@
     <!--intro-->
     <string name="intro_update_set">Установить автоматическое обновление обоев</string>
     <string name="intro_app_explain">App explain</string>
-    <string name="intro_hint_welcome">Добро пожаловать в Starth Bing</string>
+    <string name="intro_hint_welcome">Добро пожаловать в Bing Phone</string>
     <string name="intro_hint_whitelist">Это приложение должно быть добавлено в исключения фоновых приложений&#8230;. </string>
     <string name="intro_hint_battery">Система энергосбережения не даст данному приложению вовремя выполнять обновление обоев. Приложение может быть добавлено в белый список системы энергосбережения. </string>
     <string name="ignore_battery_optimization">Игнорировать оптимизацию энергосбережения</string>

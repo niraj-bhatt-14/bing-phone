@@ -51,7 +51,7 @@
                     android:layout_gravity="end"
                     android:visibility="gone">
 
-                <me.liaoheng.wallpaper.widget.ToggleImageButton
+                <com.niraj_bhatt.bing_phone.widget.ToggleImageButton
                         android:id="@+id/bing_wallpaper_detail_cover_story_toggle"
                         android:layout_width="30dp"
                         android:layout_height="30dp"
