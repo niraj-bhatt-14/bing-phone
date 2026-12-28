@@ -12,6 +12,7 @@ public class BingWallpaperImage {
     private String urlbase;
     private String copyright;
     private String copyrightlink;
+    private String title;
     private boolean wp;
     private String hsh;
     private int drk;
@@ -22,6 +23,17 @@ public class BingWallpaperImage {
     private String desc;
 
     public Wallpaper to(BingWallpaper.ToolTips toolTips) {
-        return new Wallpaper(enddate, url, urlbase, copyright, copyrightlink, desc, toolTips == null ? "" : wp ? toolTips.getWalls() : toolTips.getWalle());
+        boolean hasShortTitle = title != null && !title.trim().isEmpty();
+        boolean hasCopyright = copyright != null && !copyright.trim().isEmpty();
+        boolean hasDesc = desc != null && !desc.trim().isEmpty();
+        String wallpaperTitle = hasShortTitle ? title : copyright;
+        String wallpaperDesc;
+        if (hasShortTitle && hasCopyright) {
+            wallpaperDesc = hasDesc ? copyright + "\n\n" + desc : copyright;
+        } else {
+            wallpaperDesc = desc;
+        }
+        return new Wallpaper(enddate, url, urlbase, wallpaperTitle, copyrightlink, wallpaperDesc,
+                toolTips == null ? "" : wp ? toolTips.getWalls() : toolTips.getWalle());
     }
 }
